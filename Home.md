@@ -11,3 +11,5 @@
 ## [Creating Weeks](https://github.com/Leather128/LeatherEngine/wiki/Creating-Weeks)
 
 ## [Creating a Cutscene](https://github.com/Leather128/LeatherEngine/wiki/Creating-a-Cutscene)
+
+## [Creating an Arrow Type](https://github.com/Leather128/LeatherEngine/wiki/Creating-an-Arrow-Type)
