@@ -54,6 +54,8 @@ All these properties are pretty self explanatory with their names, so I won't go
 
 ## Creating the Week JSON
 
+### File Creation
+
 You could create the .json for the week yourself, but a faster way is to just copy-paste the `original_weeks.json` file from (in base assets) `data/week data/` into the `week data` folder in the mod.
 
 ![Original Thingy](https://user-images.githubusercontent.com/81660872/139328897-bffa514f-4f4a-4586-a9a5-cc4c4801ab2d.png)
@@ -65,6 +67,8 @@ Rename your new week's .json to something other than `original_weeks`, and then 
 In this file you'll see a lot of things, it is recommended you delete all the weeks except one so that it's easier to manage.
 
 ![Before Trim](https://user-images.githubusercontent.com/81660872/139329250-b666882e-ab8d-4c9f-a02b-e036120b9443.png) ![After Trim](https://user-images.githubusercontent.com/81660872/139329336-52b3dd93-fc98-4f1b-a3a9-5483fa41afa0.png)
+
+### Properties
 
 Change the property `groupName` to change the text that appears when selecting your weeks (because they are separated into groups).
 
