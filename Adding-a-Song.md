@@ -30,4 +30,5 @@ Then inside that folder? Just put the .json charts of your song.
 
 You don't need all difficulties, but any difficulty that isn't normal mode has an `-[insert lowercase difficulty name here]` at the end of it's name before the `.json`.
 
-## [Adding the song to freeplay](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song-to-Freeplay)
+## [Adding the song to Freeplay](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song-to-Freeplay)
+## [Adding the song to Story Mode](https://github.com/Leather128/LeatherEngine/wiki/Creating-Weeks)
