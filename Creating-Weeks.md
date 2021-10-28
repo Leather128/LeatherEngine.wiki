@@ -108,4 +108,4 @@ And now it's in the Story Menu! (Press E & Q to navigate the groups).
 
 ![Finished Week](https://user-images.githubusercontent.com/81660872/139333619-59c7f013-60b1-4991-a41c-9945129d1079.png)
 
-## [Adding the week to freeplay](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song-to-Freeplay)
+## [Adding the week to Freeplay](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song-to-Freeplay)
