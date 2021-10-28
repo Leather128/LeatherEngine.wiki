@@ -22,4 +22,4 @@ You should see it in there (it can be far down, depending on what other mods you
 
 ![In Game Screenshot](https://user-images.githubusercontent.com/81660872/139327862-7b6a7c47-ab0f-4588-a332-bf1304c63562.png)
 
-If you want to add the song to a Story Mode Week? Well go to the Week Creation Page for that.
+## [Adding the song to Story Mode](https://github.com/Leather128/LeatherEngine/wiki/Creating-Weeks)
