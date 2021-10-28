@@ -1,4 +1,5 @@
 # Leather Engine Modding Wiki
 
-## Getting Started
+## Mod Making
 
+### [Getting started](https://github.com/Leather128/LeatherEngine/wiki/Mod-Setup)
