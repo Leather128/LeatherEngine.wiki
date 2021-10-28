@@ -9,3 +9,5 @@
 ## [Adding Songs](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song)
 
 ## [Creating Weeks](https://github.com/Leather128/LeatherEngine/wiki/Creating-Weeks)
+
+## [Creating a Cutscene](https://github.com/Leather128/LeatherEngine/wiki/Creating-a-Cutscene)
