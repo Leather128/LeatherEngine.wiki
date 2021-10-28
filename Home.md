@@ -4,6 +4,8 @@
 
 ## [Creating a Character](https://github.com/Leather128/LeatherEngine/wiki/Creating-A-Character)
 
+## [Creating a Stage](https://github.com/Leather128/LeatherEngine/wiki/Creating-a-Stage)
+
 ## [Adding Songs](https://github.com/Leather128/LeatherEngine/wiki/Adding-a-Song)
 
 ## [Creating Weeks](https://github.com/Leather128/LeatherEngine/wiki/Creating-Weeks)
