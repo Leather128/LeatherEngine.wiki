@@ -12,7 +12,7 @@ To add the week assets (difficulties, menu character sprites, actual week sprite
 
 Then create another folder in it called `campaign menu`.
 
-### Weeks
+### Custom Weeks
 
 Create a folder called `weeks` in the `campaign menu` folder. Then add another folder for your week's `pathName` property (by default is `default`) in it.
 
@@ -20,7 +20,7 @@ Inside this folder you can put PNG images of all of your weeks as they appear in
 
 ![Weeks Folder](https://user-images.githubusercontent.com/81660872/139332106-a7e0de3a-99c4-4d0e-acdb-12e324eb01c7.png)
 
-### Difficulties
+### Custom Difficulties
 
 Create a folder called `difficulties` in the `campaign menu` folder. You *can* add another folder in that folder to organize things, but it is not required.
 
@@ -28,7 +28,7 @@ Put PNG files of all your difficulties as they will appear in game inside the fo
 
 ![Difficulty PNGS](https://user-images.githubusercontent.com/81660872/139332431-689c4dde-2a22-42f9-a9a5-f760d119d81c.png)
 
-### Menu Characters
+### Custom Menu Characters
 
 Create a folder called `characters` in the `campaign menu` folder. You *can* add another folder in that folder to organize things, but it is not required.
 
