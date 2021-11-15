@@ -1,4 +1,4 @@
-# Creating Weeks
+# # Creating Weeks
 
 ## Week Setup
 
@@ -76,7 +76,7 @@ Change the property `groupName` to change the text that appears when selecting y
 
 ![In Game](https://user-images.githubusercontent.com/81660872/139329917-681fc0eb-355e-4739-b01d-e0ee3a8501f3.png)
 
-Change the `songs` property in any week in the json to change what songs there are (separated by commas).
+Change the `songs` property in any week in the json to change what songs (WITH EXACT SAME NAME AS THE CHART AND AUDIO FILES) there are (separated by commas).
 
 ![Week Property](https://user-images.githubusercontent.com/81660872/139330170-0059ad19-4d6f-47d9-9356-1ae3abe879ce.png)
 
