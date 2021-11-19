@@ -30,6 +30,8 @@ In the `arrow types` folder create a .txt file with the same name as your arrow 
 
 `Line 3` controls the amount of damage taken when you miss the note.
 
+`Line 4` controls the amount of damage taken when you miss a held version of the note. (v0.3.9+)
+
 In the `ui skins` folder create folders for the names of each ui skin you want your arrow type to support.
 
 Then in each ui skin's folder create a .txt file with the name of your arrow type.
