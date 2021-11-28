@@ -6,7 +6,7 @@ First create four folders, one called `_append`, another called `data`, another 
 
 In `_append` create a folder named `data`.
 
-In `data` create a folder named `character data`.
+In `data` (not the one in `_append`) create a folder named `character data`.
 
 In `images` create a folder named `icons`.
 
@@ -32,7 +32,7 @@ In the `characters` folder (in the `images` folder in the `shared` folder), put 
 
 ## Creating the JSON
 
-In the `character data` folder (in the `data` folder) create a new folder that has the same name as your character (CASE SENSITIVE).
+In the `character data` folder (in the `data` folder that's not in `_append`) create a new folder that has the same name as your character (CASE SENSITIVE).
 
 Copy-Paste the config.json from another character into this folder (I chose bf's one which is in `[BASE GAME ASSETS]/data/character data/bf/`).
 
