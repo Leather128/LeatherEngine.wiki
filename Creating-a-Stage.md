@@ -51,6 +51,8 @@ The layering of each sprite is determined by where they are in the list of sprit
 
 `alpha` this is the transparency value (1 = fully visible, 0 = not visible) of the object. (version 0.3.9+ only!!!)
 
+`updateHitbox` disables or enables the hitbox from updated when the sprite is scaled (by default is true!!!) (version 0.3.9+ only!!!) (only use if you know what you're doing!!!)
+
 #### Animated Sprites
 
 To have a sprite be animated, set it's `is_Animated` to true.
