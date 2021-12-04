@@ -49,6 +49,8 @@ The layering of each sprite is determined by where they are in the list of sprit
 
 `layer` this is the layer the object is on, if it is set to `foreground` it goes above all characters (otherwise, it's behind them)
 
+`alpha` this is the transparency value (1 = fully visible, 0 = not visible) of the object. (version 0.3.9+ only!!!)
+
 #### Animated Sprites
 
 To have a sprite be animated, set it's `is_Animated` to true.
