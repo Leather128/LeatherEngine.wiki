@@ -30,7 +30,7 @@ In the `arrow types` folder create a .txt file with the same name as your arrow 
 
 `Line 3` controls the amount of damage taken when you miss the note.
 
-`Line 4` controls the amount of damage taken when you miss a held version of the note. (v0.3.9+)
+`Line 4` controls the amount of damage taken when you miss a held version of the note. (v0.4.0+)
 
 In the `ui skins` folder create folders for the names of each ui skin you want your arrow type to support.
 
@@ -42,9 +42,11 @@ Then in each ui skin's folder create a .txt file with the name of your arrow typ
 
 `Line 2` controls the X Offset in the charter.
 
-`Line 3` controls the size of the notes in the charter.
+`Line 3` controls the size (y) of the notes in the charter.
 
 `Line 4` controls the Y Offset in the charter.
+
+`Line 5` controls the size (x) of the notes in the charter. (v0.4.0+)
 
 In `_append/data` add a file named `arrowTypes.txt` and put the arrow type name in it.
 
