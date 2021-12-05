@@ -20,6 +20,8 @@ In the `icons` folder (in the `images` folder), you can put icons (PNGS, no XMLS
 
 To create icons, make a new PNG that is 150px tall, and 150, 300, or 450 pixels wide. The reason you always want to have a multiple of 150 is because each icon is 150x150px (default, dead, winning).
 
+### ***KEEP IN MIND THAT THE HEALTH ICONS HAVE TO BE AT LEAST 150px TALL and 150px WIDE OR THE GAME CRASHES WHEN LOADING THEM!!!***
+
 They will look like this in the folder (`[CHARACTER NAME]-icons.png`):
 
 ![Icons](https://user-images.githubusercontent.com/81660872/139337467-8ea75964-7076-4bfa-aab8-cb33c9cb52be.png)
