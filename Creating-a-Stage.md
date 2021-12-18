@@ -47,7 +47,7 @@ The layering of each sprite is determined by where they are in the list of sprit
 
 `object_Name` this is the name that object uses in a modchart (by default its set to `undefinedSprite[INSERT LIST INDEX]`)
 
-`layer` this is the layer the object is on, if it is set to `foreground` it goes above all characters (otherwise, it's behind them)
+`layer` this is the layer the object is on, if it is set to `foreground` it goes above all characters, if it is set to `gf` it goes above gf, and no one else (v0.5+), otherwise, it's behind them.
 
 `alpha` this is the transparency value (1 = fully visible, 0 = not visible) of the object. (version 0.4.0+ only!!!)
 
