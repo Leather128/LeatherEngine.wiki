@@ -48,6 +48,8 @@ Then in each ui skin's folder create a .txt file with the name of your arrow typ
 
 `Line 5` controls the size (x) of the notes in the charter. (v0.4.0+)
 
+`Line 6` controls whether the note is effected by Note Color (`true` or `false`) (by default is `true`). (v0.5.0+)
+
 In `_append/data` add a file named `arrowTypes.txt` and put the arrow type name in it.
 
 Make a new folder in `_append/data` called `ui skins` and then make folders for all the ui skins you want to support and put a file named `types.txt` in each one, then put the arrow type name in the `types.txt`.
