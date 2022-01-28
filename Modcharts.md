@@ -2,7 +2,7 @@
 
 ## Global Variables
 
-`difficulty` - Integer representing the difficulty (v0.4.0.3 or lower) | String that is the difficulty name (v0.5.0+)
+`difficulty` - Integer representing the difficulty (v0.4.0.3 or lower) | String that is the difficulty name (v0.4.1+)
 
 `bpm` - Song BPM
 
