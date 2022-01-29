@@ -1,6 +1,6 @@
 # Modchart Docs
 
-## Global Variables
+## Global Variables (keep in mind that stuff that is a bool (aka true or false) might be kinda broken for compatiblity reasons)
 
 `difficulty` - Integer representing the difficulty (v0.4.0.3 or lower) | String that is the difficulty name (v0.4.1+)
 
