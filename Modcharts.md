@@ -12,7 +12,9 @@
 
 `fpsCap` - Player's FPS Cap (and no u can't actually change it lol)
 
-`downscroll` - Whether or not the player has downscroll on (true or false)
+`downscroll` - Whether or not the player has downscroll on (1 or 0)
+
+`downscrollBool` - Whether or not the player has downscroll on (true or false) (v0.4.1+)
 
 `cameraZooms` - Player's Camera Bounce Setting
 
@@ -30,15 +32,23 @@
 
 `strumLine2Visible` - Player Strums are visible?
 
-`screenWidth` - 1280
+`screenWidth` - Display Width
 
-`screenHeight` - 720
+`screenHeight` - Display Height
+
+`windowWidth` - 1280
+
+`windowHeight` - 720
 
 `mustHit` - Current section is must hit?
 
 `strumLineY` - Initial Strumline Y Position
 
 `inReplay` - Is the player in a replay?
+
+`animatedBackgrounds` - Whether the player has animated backgrounds on.
+
+`characterPlayingAs` - An Integer representing the side that is being played (0 = BF, 1 = Opponent, -1 = Both (unused))
 
 ## Functions
 
