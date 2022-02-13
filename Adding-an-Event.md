@@ -8,7 +8,7 @@ Make a folder called `_append` in the folder your mod is in (unless it already e
 
 The events in eventList.txt are formatted like this: `[Name Of Event]~[First Value Description]~[Second Value Description]`
 
-An example would be: `Spin Character~Character to spin (BF, Dad, GF)~Spin Value (duration,intensity)`
+An example would be: `Set Character X~Character to set x of (BF, Dad, GF)~X Value (can be a decimal)`
 
 ## Event Code
 
