@@ -17,3 +17,5 @@ If you don't have the File Extensions setting on in your file browser, than a lo
 ## [Creating a Cutscene](https://github.com/Leather128/LeatherEngine/wiki/Creating-a-Cutscene)
 
 ## [Creating an Arrow Type](https://github.com/Leather128/LeatherEngine/wiki/Creating-an-Arrow-Type)
+
+## [Adding an Event](https://github.com/Leather128/LeatherEngine/wiki/Adding-an-Event)
