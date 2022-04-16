@@ -97,32 +97,32 @@ Sets value of variable from PlayState
 
 ## Window Functions
 
-```lua
-setWindowPos(x, y)
+```haxe
+setWindowPos(x:int, y:int)
 ```
 Sets the window position on the screen.
 
-```lua
+```haxe
 getWindowX()
 ```
 Gets the current window x position.
 
-```lua
+```haxe
 getWindowY()
 ```
 Gets the current window y position.
 
-```lua
+```haxe
 getCenteredWindowX()
 ```
 Gets the current window x position but centered on the screen.
 
-```lua
+```haxe
 getCenteredWindowY()
 ```
 Gets the current window y position but centered on the screen.
 
-```lua
-resizeWindow(width, height)
+```haxe
+resizeWindow(width:int, height:int)
 ```
 Sets the window size in pixels.
