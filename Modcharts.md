@@ -98,7 +98,7 @@ Sets value of variable from PlayState
 ## Window Functions
 
 ```haxe
-setWindowPos(x:int, y:int)
+setWindowPos(x:Int, y:Int)
 ```
 Sets the window position on the screen.
 
@@ -123,6 +123,6 @@ getCenteredWindowY()
 Gets the current window y position but centered on the screen.
 
 ```haxe
-resizeWindow(width:int, height:int)
+resizeWindow(width:Int, height:Int)
 ```
 Sets the window size in pixels.
