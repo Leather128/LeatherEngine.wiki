@@ -94,3 +94,35 @@ Returns the value of a variable from PlayState.
 setProperty(object:String, property:String, value:Dynamic)
 ```
 Sets value of variable from PlayState
+
+## Window Functions
+
+```lua
+setWindowPos(x, y)
+```
+Sets the window position on the screen.
+
+```lua
+getWindowX()
+```
+Gets the current window x position.
+
+```lua
+getWindowY()
+```
+Gets the current window y position.
+
+```lua
+getCenteredWindowX()
+```
+Gets the current window x position but centered on the screen.
+
+```lua
+getCenteredWindowY()
+```
+Gets the current window y position but centered on the screen.
+
+```lua
+resizeWindow(width, height)
+```
+Sets the window size in pixels.
