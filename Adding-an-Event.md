@@ -2,7 +2,7 @@
 
 ## Event List
 
-Make a folder called `data` in the folder your mod is in (unless it already exists), then make another folder called `event data` in the `data` folder you just made (no, not the `data folder` in `_append` just the one in your mod's folder).
+Make a folder called `data` in the folder your mod is in (unless it already exists), then make another folder called `event data` in the `data` folder you just made (no, not the `data` folder in `_append` just the one in your mod's folder).
 
 Make a folder called `_append` in the folder your mod is in (unless it already exists), make another one called `data` in `_append`. Then make a file called `eventList.txt` this is the file where you put your events.
 
