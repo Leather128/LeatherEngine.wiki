@@ -2,6 +2,21 @@
 
 ## Warning! This documentation is VERY unfinished, you will probably have to look in the source code of Leather Engine to find everything you can do for the moment.
 
+## Basic Types
+```lua
+-- Int
+-- Any number that isn't a decimal
+
+-- Float
+-- A number
+
+-- Boolean (Bool for short)
+true or false
+
+-- String
+"A string of characters! :D"
+```
+
 ## Blocked Classes / Functions
 
 - os (allows access to the operating system, which can also be dangerous)
@@ -31,4 +46,61 @@ playerKeyCount
 ```lua
 -- The speed variable for the current song (the song's scroll speed).
 scrollspeed
+```
+```lua
+-- Int representation of the current beat of the song.
+curBeat
+```
+```lua
+-- Int representation of the current step of the song.
+curStep
+```
+```lua
+-- Float representation of the time between each step of the song (in milliseconds!)
+crochet
+```
+
+### Player Settings
+
+```lua
+-- Boolean representation of whether you have botplay on or off
+bot
+```
+```lua
+-- Boolean representation of whether you have no death on or off
+noDeath
+```
+```lua
+-- Boolean representation of whether you have downscroll on or off
+downscrollBool
+```
+```lua
+-- Boolean representation of whether you have middlescroll on or off
+middlescroll
+```
+```lua
+-- Boolean representation of whether you have flashingLights on or off (equal to flashing)
+flashingLights or flashing
+```
+```lua
+-- (Is always true because there is currently no setting for distractions in-game)
+distractions
+```
+```lua
+-- Boolean representation of whether you have animatedBackgrounds on or off
+animatedBackgrounds
+```
+```lua
+-- Current framerate cap.
+fpsCap
+```
+```lua
+-- Boolean representation of whether you have cameraZooms on or off
+cameraZooms
+```
+
+### Deprecated
+```lua
+-- Int representation of whether you have downscroll on or off (Deprecated)
+downscroll
 ```
