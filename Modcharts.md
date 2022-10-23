@@ -1,6 +1,6 @@
 # Lua API Documentation
 
-## Warning! This documentation is VERY unfinished, you will probably have to look in the source code of Leather Engine to find everything you can do for the moment.
+## Warning! This documentation is VERY unfinished, you will probably have to look in the [source code](https://github.com/Leather128/LeatherEngine/blob/main/source/modding/ModchartUtilities.hx) of Leather Engine to find everything you can do for the moment.
 
 ## Basic Types
 
