@@ -20,4 +20,4 @@ In `_polymod_meta.json` you can define things like the mod name, authors, etc.
 
 The `_polymod_icon.png` is just a simple PNG file. Just remember that whatever image it is, will always be squished into 150x150 resolution, so it's recommended to at least make it a 1:1 aspect ratio.
 
-After you've done all that? Your mod is setup for changing! Just enable it in-game and you can access anything you add to it!
+After you've done all that? Your mod is ready! Just enable it in-game and you can access anything you add to it!
