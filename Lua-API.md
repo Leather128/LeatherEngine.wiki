@@ -48,9 +48,11 @@ function start(song)
     end)
 
     loadScript("test-script")
+
+    print(exists('yourMom'))
 end
 ```
-> Creates and moves a text label across the screen with tweens (also loads another script named 'test-script')
+> Creates and moves a text label across the screen with tweens (also loads another script named 'test-script' and prints whether or not the `yourMom` sprite exists)
 
 ```lua
 -- when the stage lua is created
