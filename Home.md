@@ -1,5 +1,8 @@
 # DISCLAIMER:
 
+> [!WARNING]
+> This engine is deprecated and will not receive new wiki updates.
+
 If you don't have the File Extensions setting on in your file browser, than a lot of this will be useless and not work. Make ABSOLUTELY SURE you have file extensions on before doing any of this.
 
 # Leather Engine Modding Wiki
